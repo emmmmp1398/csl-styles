@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0">
+  <info>
+    <title>Vancouver Brackets with DOI and PMID</title>
+    <id>http://www.zotero.org/styles/vancouver-brackets-doi-pmid</id>
+    <link href="http://www.zotero.org/styles/vancouver"/>
+    <author>
+      <name>Custom by ChatGPT</name>
+    </author>
+    <category citation-format="numeric"/>
+    <category field="medicine"/>
+  </info>
+
+  <!-- In-text citations -->
+  <citation>
+    <layout prefix="[" suffix="]" delimiter=", ">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- Bibliography -->
+  <bibliography>
+    <layout hanging-indent="true" delimiter=". ">
+      <!-- Author list -->
+      <names variable="author">
+        <name and="text" delimiter=", " initialize-with=". "/>
+        <label form="short" prefix=" (" suffix=")"/>
+      </names>
+
+      <!-- Article title (sentence case) -->
+      <text variable="title" text-case="sentence"/>
+
+      <!-- Journal name abbreviated -->
+      <group delimiter=". ">
+        <text variable="container-title" form="short"/>
+        <text variable="volume" prefix=" " />
+        <text variable="issue" prefix="(" suffix=")"/>
+        <text variable="page" prefix=": "/>
+        <text variable="issued" prefix=";"/>
+      </group>
+
+      <!-- DOI and PMID -->
+      <group delimiter=". ">
+        <text variable="DOI" prefix="doi:"/>
+        <text variable="PMID" prefix="PMID:"/>
+      </group>
+    </layout>
+  </bibliography>
+</style>
